@@ -1,6 +1,6 @@
 # VELOCITY 5420 LABVIEW CODE FOR 2017
 
-This code will acomplish the following:
+This code will accomplish the following:
  * Basic Autonomous
  * Driving for the main Operator
  * An override control for the Secondary Operator
